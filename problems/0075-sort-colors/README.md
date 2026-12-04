@@ -96,3 +96,4 @@ The array has one each of 0, 1, and 2, arranged in-place in the order 0, 1, 2.
 | Solution | Language | Time Complexity | Space Complexity | Runtime | Memory | Date Solved |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Solution 1](./Solution_1.cpp) | cpp | `O(log N)` | `O(1)` | 0 ms | 11.8 MB | 2026-12-04 |
+| [Solution 2](./Solution_2.cpp) | cpp | `O(log N)` | `O(1)` | 0 ms | 11.7 MB | 2026-12-04 |
