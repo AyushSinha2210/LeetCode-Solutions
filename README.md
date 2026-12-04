@@ -16,7 +16,7 @@
 | 0020 | [Valid Parentheses](./problems/0020-valid-parentheses) | Easy | [Solution 2](./problems/0020-valid-parentheses/Solution_2.cpp) | `O(N)` | `O(1)` | cpp |
 | 0053 | [Maximum Subarray](./problems/0053-maximum-subarray) | Medium | [Solution 1](./problems/0053-maximum-subarray/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 0073 | [Set Matrix Zeroes](./problems/0073-set-matrix-zeroes) | Medium | [Solution 1](./problems/0073-set-matrix-zeroes/Solution_1.cpp) | `O(N^2)` | `O(1)` | cpp |
-| 0075 | [Sort Colors](./problems/0075-sort-colors) | Medium | [Solution 1](./problems/0075-sort-colors/Solution_1.cpp) | `O(log N)` | `O(1)` | cpp |
+| 0075 | [Sort Colors](./problems/0075-sort-colors) | Medium | [Solution 2](./problems/0075-sort-colors/Solution_2.cpp) | `O(log N)` | `O(1)` | cpp |
 | 0238 | [Product of Array Except Self](./problems/0238-product-of-array-except-self) | Medium | [Solution 1](./problems/0238-product-of-array-except-self/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 1295 | [Find Numbers with Even Number of Digits](./problems/1295-find-numbers-with-even-number-of-digits) | Easy | [Solution 1](./problems/1295-find-numbers-with-even-number-of-digits/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 
