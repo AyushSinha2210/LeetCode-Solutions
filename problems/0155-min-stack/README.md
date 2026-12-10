@@ -84,3 +84,4 @@ minStack.getMin(); // return -2
 | Solution | Language | Time Complexity | Space Complexity | Runtime | Memory | Date Solved |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Solution 1](./Solution_1.cpp) | cpp | `O(2^N)` | `O(N)` | 204 ms | 150.9 MB | 2026-12-10 |
+| [Solution 2](./Solution_2.cpp) | cpp | `O(2^N)` | `O(N)` | 318 ms | 151.1 MB | 2026-12-10 |
