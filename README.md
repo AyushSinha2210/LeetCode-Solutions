@@ -2,9 +2,9 @@
 
 > Automated LeetCode solution tracker with multi-solution versioning and Time & Space Complexity analysis.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-9-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-10-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
 [![Easy](https://img.shields.io/badge/Easy-2-teal?style=for-the-badge)](https://leetcode.com)
-[![Medium](https://img.shields.io/badge/Medium-7-orange?style=for-the-badge)](https://leetcode.com)
+[![Medium](https://img.shields.io/badge/Medium-8-orange?style=for-the-badge)](https://leetcode.com)
 [![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)](https://leetcode.com)
 
 ---
@@ -19,6 +19,7 @@
 | 0075 | [Sort Colors](./problems/0075-sort-colors) | Medium | [Solution 2](./problems/0075-sort-colors/Solution_2.cpp) | `O(log N)` | `O(1)` | cpp |
 | 0122 | [Best Time to Buy and Sell Stock II](./problems/0122-best-time-to-buy-and-sell-stock-ii) | Medium | [Solution 1](./problems/0122-best-time-to-buy-and-sell-stock-ii/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 0152 | [Maximum Product Subarray](./problems/0152-maximum-product-subarray) | Medium | [Solution 2](./problems/0152-maximum-product-subarray/Solution_2.cpp) | `O(N)` | `O(1)` | cpp |
+| 0155 | [Min Stack](./problems/0155-min-stack) | Medium | [Solution 1](./problems/0155-min-stack/Solution_1.cpp) | `O(2^N)` | `O(N)` | cpp |
 | 0238 | [Product of Array Except Self](./problems/0238-product-of-array-except-self) | Medium | [Solution 1](./problems/0238-product-of-array-except-self/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 0560 | [Subarray Sum Equals K](./problems/0560-subarray-sum-equals-k) | Medium | [Solution 1](./problems/0560-subarray-sum-equals-k/Solution_1.cpp) | `O(n)` | `O(n)` | cpp |
 | 1295 | [Find Numbers with Even Number of Digits](./problems/1295-find-numbers-with-even-number-of-digits) | Easy | [Solution 1](./problems/1295-find-numbers-with-even-number-of-digits/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
