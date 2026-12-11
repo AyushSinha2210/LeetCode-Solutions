@@ -2,8 +2,8 @@
 
 > Automated LeetCode solution tracker with multi-solution versioning and Time & Space Complexity analysis.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-11-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
-[![Easy](https://img.shields.io/badge/Easy-2-teal?style=for-the-badge)](https://leetcode.com)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-12-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
+[![Easy](https://img.shields.io/badge/Easy-3-teal?style=for-the-badge)](https://leetcode.com)
 [![Medium](https://img.shields.io/badge/Medium-9-orange?style=for-the-badge)](https://leetcode.com)
 [![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)](https://leetcode.com)
 
@@ -17,6 +17,7 @@
 | 0053 | [Maximum Subarray](./problems/0053-maximum-subarray) | Medium | [Solution 1](./problems/0053-maximum-subarray/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 0073 | [Set Matrix Zeroes](./problems/0073-set-matrix-zeroes) | Medium | [Solution 1](./problems/0073-set-matrix-zeroes/Solution_1.cpp) | `O(N^2)` | `O(1)` | cpp |
 | 0075 | [Sort Colors](./problems/0075-sort-colors) | Medium | [Solution 2](./problems/0075-sort-colors/Solution_2.cpp) | `O(log N)` | `O(1)` | cpp |
+| 0119 | [Pascal's Triangle II](./problems/0119-pascals-triangle-ii) | Easy | [Solution 1](./problems/0119-pascals-triangle-ii/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 0122 | [Best Time to Buy and Sell Stock II](./problems/0122-best-time-to-buy-and-sell-stock-ii) | Medium | [Solution 1](./problems/0122-best-time-to-buy-and-sell-stock-ii/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 0152 | [Maximum Product Subarray](./problems/0152-maximum-product-subarray) | Medium | [Solution 2](./problems/0152-maximum-product-subarray/Solution_2.cpp) | `O(N)` | `O(1)` | cpp |
 | 0155 | [Min Stack](./problems/0155-min-stack) | Medium | [Solution 2](./problems/0155-min-stack/Solution_2.cpp) | `O(2^N)` | `O(N)` | cpp |
