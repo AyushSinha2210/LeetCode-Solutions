@@ -85,3 +85,4 @@ Example 3:**
 | Solution | Language | Time Complexity | Space Complexity | Runtime | Memory | Date Solved |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Solution 1](./Solution_1.cpp) | cpp | `O(N)` | `O(1)` | 0 ms | 20.1 MB | 2026-12-04 |
+| [Solution 2](./Solution_2.cpp) | cpp | `O(N)` | `O(1)` | 0 ms | 20 MB | 2026-12-13 |
