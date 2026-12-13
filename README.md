@@ -18,7 +18,7 @@
 | 0073 | [Set Matrix Zeroes](./problems/0073-set-matrix-zeroes) | Medium | [Solution 1](./problems/0073-set-matrix-zeroes/Solution_1.cpp) | `O(N^2)` | `O(1)` | cpp |
 | 0075 | [Sort Colors](./problems/0075-sort-colors) | Medium | [Solution 2](./problems/0075-sort-colors/Solution_2.cpp) | `O(log N)` | `O(1)` | cpp |
 | 0119 | [Pascal's Triangle II](./problems/0119-pascals-triangle-ii) | Easy | [Solution 1](./problems/0119-pascals-triangle-ii/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
-| 0122 | [Best Time to Buy and Sell Stock II](./problems/0122-best-time-to-buy-and-sell-stock-ii) | Medium | [Solution 1](./problems/0122-best-time-to-buy-and-sell-stock-ii/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
+| 0122 | [Best Time to Buy and Sell Stock II](./problems/0122-best-time-to-buy-and-sell-stock-ii) | Medium | [Solution 2](./problems/0122-best-time-to-buy-and-sell-stock-ii/Solution_2.cpp) | `O(N)` | `O(1)` | cpp |
 | 0152 | [Maximum Product Subarray](./problems/0152-maximum-product-subarray) | Medium | [Solution 2](./problems/0152-maximum-product-subarray/Solution_2.cpp) | `O(N)` | `O(1)` | cpp |
 | 0155 | [Min Stack](./problems/0155-min-stack) | Medium | [Solution 2](./problems/0155-min-stack/Solution_2.cpp) | `O(2^N)` | `O(N)` | cpp |
 | 0238 | [Product of Array Except Self](./problems/0238-product-of-array-except-self) | Medium | [Solution 1](./problems/0238-product-of-array-except-self/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
