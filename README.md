@@ -2,8 +2,8 @@
 
 > Automated LeetCode solution tracker with multi-solution versioning and Time & Space Complexity analysis.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-14-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
-[![Easy](https://img.shields.io/badge/Easy-4-teal?style=for-the-badge)](https://leetcode.com)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-15-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
+[![Easy](https://img.shields.io/badge/Easy-5-teal?style=for-the-badge)](https://leetcode.com)
 [![Medium](https://img.shields.io/badge/Medium-10-orange?style=for-the-badge)](https://leetcode.com)
 [![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)](https://leetcode.com)
 
@@ -25,6 +25,7 @@
 | 0155 | [Min Stack](./problems/0155-min-stack) | Medium | [Solution 2](./problems/0155-min-stack/Solution_2.cpp) | `O(2^N)` | `O(N)` | cpp |
 | 0238 | [Product of Array Except Self](./problems/0238-product-of-array-except-self) | Medium | [Solution 1](./problems/0238-product-of-array-except-self/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 0560 | [Subarray Sum Equals K](./problems/0560-subarray-sum-equals-k) | Medium | [Solution 1](./problems/0560-subarray-sum-equals-k/Solution_1.cpp) | `O(n)` | `O(n)` | cpp |
+| 1021 | [Remove Outermost Parentheses](./problems/1021-remove-outermost-parentheses) | Easy | [Solution 1](./problems/1021-remove-outermost-parentheses/Solution_1.cpp) | `O(n)` | `O(1)` | cpp |
 | 1295 | [Find Numbers with Even Number of Digits](./problems/1295-find-numbers-with-even-number-of-digits) | Easy | [Solution 1](./problems/1295-find-numbers-with-even-number-of-digits/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 2149 | [Rearrange Array Elements by Sign](./problems/2149-rearrange-array-elements-by-sign) | Medium | [Solution 1](./problems/2149-rearrange-array-elements-by-sign/Solution_1.cpp) | `O(n)` | `O(n)` | cpp |
 
