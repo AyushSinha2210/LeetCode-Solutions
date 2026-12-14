@@ -2,9 +2,9 @@
 
 > Automated LeetCode solution tracker with multi-solution versioning and Time & Space Complexity analysis.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-18-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-19-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
 [![Easy](https://img.shields.io/badge/Easy-5-teal?style=for-the-badge)](https://leetcode.com)
-[![Medium](https://img.shields.io/badge/Medium-13-orange?style=for-the-badge)](https://leetcode.com)
+[![Medium](https://img.shields.io/badge/Medium-14-orange?style=for-the-badge)](https://leetcode.com)
 [![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)](https://leetcode.com)
 
 ---
@@ -24,6 +24,7 @@
 | 0119 | [Pascal's Triangle II](./problems/0119-pascals-triangle-ii) | Easy | [Solution 1](./problems/0119-pascals-triangle-ii/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 0122 | [Best Time to Buy and Sell Stock II](./problems/0122-best-time-to-buy-and-sell-stock-ii) | Medium | [Solution 2](./problems/0122-best-time-to-buy-and-sell-stock-ii/Solution_2.cpp) | `O(N)` | `O(1)` | cpp |
 | 0152 | [Maximum Product Subarray](./problems/0152-maximum-product-subarray) | Medium | [Solution 2](./problems/0152-maximum-product-subarray/Solution_2.cpp) | `O(N)` | `O(1)` | cpp |
+| 0153 | [Find Minimum in Rotated Sorted Array](./problems/0153-find-minimum-in-rotated-sorted-array) | Medium | [Solution 1](./problems/0153-find-minimum-in-rotated-sorted-array/Solution_1.cpp) | `O(log N)` | `O(1)` | cpp |
 | 0155 | [Min Stack](./problems/0155-min-stack) | Medium | [Solution 2](./problems/0155-min-stack/Solution_2.cpp) | `O(2^N)` | `O(N)` | cpp |
 | 0238 | [Product of Array Except Self](./problems/0238-product-of-array-except-self) | Medium | [Solution 1](./problems/0238-product-of-array-except-self/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 0560 | [Subarray Sum Equals K](./problems/0560-subarray-sum-equals-k) | Medium | [Solution 1](./problems/0560-subarray-sum-equals-k/Solution_1.cpp) | `O(n)` | `O(n)` | cpp |
