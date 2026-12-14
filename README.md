@@ -2,9 +2,9 @@
 
 > Automated LeetCode solution tracker with multi-solution versioning and Time & Space Complexity analysis.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-15-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-16-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
 [![Easy](https://img.shields.io/badge/Easy-5-teal?style=for-the-badge)](https://leetcode.com)
-[![Medium](https://img.shields.io/badge/Medium-10-orange?style=for-the-badge)](https://leetcode.com)
+[![Medium](https://img.shields.io/badge/Medium-11-orange?style=for-the-badge)](https://leetcode.com)
 [![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)](https://leetcode.com)
 
 ---
@@ -27,6 +27,7 @@
 | 0560 | [Subarray Sum Equals K](./problems/0560-subarray-sum-equals-k) | Medium | [Solution 1](./problems/0560-subarray-sum-equals-k/Solution_1.cpp) | `O(n)` | `O(n)` | cpp |
 | 1021 | [Remove Outermost Parentheses](./problems/1021-remove-outermost-parentheses) | Easy | [Solution 1](./problems/1021-remove-outermost-parentheses/Solution_1.cpp) | `O(n)` | `O(1)` | cpp |
 | 1295 | [Find Numbers with Even Number of Digits](./problems/1295-find-numbers-with-even-number-of-digits) | Easy | [Solution 1](./problems/1295-find-numbers-with-even-number-of-digits/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
+| 1781 | [Sum of Beauty of All Substrings](./problems/1781-sum-of-beauty-of-all-substrings) | Medium | [Solution 1](./problems/1781-sum-of-beauty-of-all-substrings/Solution_1.cpp) | `O(N^3)` | `O(N)` | cpp |
 | 2149 | [Rearrange Array Elements by Sign](./problems/2149-rearrange-array-elements-by-sign) | Medium | [Solution 1](./problems/2149-rearrange-array-elements-by-sign/Solution_1.cpp) | `O(n)` | `O(n)` | cpp |
 
 ---
