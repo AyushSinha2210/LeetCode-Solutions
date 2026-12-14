@@ -2,9 +2,9 @@
 
 > Automated LeetCode solution tracker with multi-solution versioning and Time & Space Complexity analysis.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-17-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-18-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
 [![Easy](https://img.shields.io/badge/Easy-5-teal?style=for-the-badge)](https://leetcode.com)
-[![Medium](https://img.shields.io/badge/Medium-12-orange?style=for-the-badge)](https://leetcode.com)
+[![Medium](https://img.shields.io/badge/Medium-13-orange?style=for-the-badge)](https://leetcode.com)
 [![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)](https://leetcode.com)
 
 ---
@@ -19,6 +19,7 @@
 | 0053 | [Maximum Subarray](./problems/0053-maximum-subarray) | Medium | [Solution 1](./problems/0053-maximum-subarray/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 0073 | [Set Matrix Zeroes](./problems/0073-set-matrix-zeroes) | Medium | [Solution 1](./problems/0073-set-matrix-zeroes/Solution_1.cpp) | `O(N^2)` | `O(1)` | cpp |
 | 0075 | [Sort Colors](./problems/0075-sort-colors) | Medium | [Solution 2](./problems/0075-sort-colors/Solution_2.cpp) | `O(log N)` | `O(1)` | cpp |
+| 0081 | [Search in Rotated Sorted Array II](./problems/0081-search-in-rotated-sorted-array-ii) | Medium | [Solution 1](./problems/0081-search-in-rotated-sorted-array-ii/Solution_1.cpp) | `O(log N)` | `O(1)` | cpp |
 | 0118 | [Pascal's Triangle](./problems/0118-pascals-triangle) | Easy | [Solution 1](./problems/0118-pascals-triangle/Solution_1.cpp) | `O(N^2)` | `O(M * N)` | cpp |
 | 0119 | [Pascal's Triangle II](./problems/0119-pascals-triangle-ii) | Easy | [Solution 1](./problems/0119-pascals-triangle-ii/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
 | 0122 | [Best Time to Buy and Sell Stock II](./problems/0122-best-time-to-buy-and-sell-stock-ii) | Medium | [Solution 2](./problems/0122-best-time-to-buy-and-sell-stock-ii/Solution_2.cpp) | `O(N)` | `O(1)` | cpp |
