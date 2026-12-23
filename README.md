@@ -2,8 +2,8 @@
 
 > Automated LeetCode solution tracker with multi-solution versioning and Time & Space Complexity analysis.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-19-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
-[![Easy](https://img.shields.io/badge/Easy-5-teal?style=for-the-badge)](https://leetcode.com)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-20-brightgreen?style=for-the-badge&logo=leetcode)](https://leetcode.com)
+[![Easy](https://img.shields.io/badge/Easy-6-teal?style=for-the-badge)](https://leetcode.com)
 [![Medium](https://img.shields.io/badge/Medium-14-orange?style=for-the-badge)](https://leetcode.com)
 [![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)](https://leetcode.com)
 
@@ -17,6 +17,7 @@
 | 0033 | [Search in Rotated Sorted Array](./problems/0033-search-in-rotated-sorted-array) | Medium | [Solution 1](./problems/0033-search-in-rotated-sorted-array/Solution_1.cpp) | `O(log N)` | `O(1)` | cpp |
 | 0048 | [Rotate Image](./problems/0048-rotate-image) | Medium | [Solution 1](./problems/0048-rotate-image/Solution_1.cpp) | `O(N^2)` | `O(1)` | cpp |
 | 0053 | [Maximum Subarray](./problems/0053-maximum-subarray) | Medium | [Solution 1](./problems/0053-maximum-subarray/Solution_1.cpp) | `O(N)` | `O(1)` | cpp |
+| 0069 | [Sqrt(x)](./problems/0069-sqrtx) | Easy | [Solution 1](./problems/0069-sqrtx/Solution_1.cpp) | `O(log N)` | `O(1)` | cpp |
 | 0073 | [Set Matrix Zeroes](./problems/0073-set-matrix-zeroes) | Medium | [Solution 1](./problems/0073-set-matrix-zeroes/Solution_1.cpp) | `O(N^2)` | `O(1)` | cpp |
 | 0075 | [Sort Colors](./problems/0075-sort-colors) | Medium | [Solution 2](./problems/0075-sort-colors/Solution_2.cpp) | `O(log N)` | `O(1)` | cpp |
 | 0081 | [Search in Rotated Sorted Array II](./problems/0081-search-in-rotated-sorted-array-ii) | Medium | [Solution 1](./problems/0081-search-in-rotated-sorted-array-ii/Solution_1.cpp) | `O(log N)` | `O(1)` | cpp |
